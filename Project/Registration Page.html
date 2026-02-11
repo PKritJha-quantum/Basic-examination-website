@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <style>
+        body{
+            padding:100px 400px;
+            background-image:linear-gradient(hwb(0 100% 0%), hwb(108 46% 40%),hsl(120, 20%, 36%))
+        }
+        .container{
+            background-color:white;
+            border: 2px solid black;
+            padding: 20px;
+        }
+        h1{
+            text-align:center;  
+        }
+        p{
+            font-size: 20px;
+            font-family:Bookman Old Style;  
+        }
+        a{
+            padding:2px 2px;
+            border:2px solid black;
+            border-radius: 4px;
+            text-decoration:none;
+            background-color:rgba(255, 255, 255, 0.502);
+            color:rgb(0, 0, 0);
+        }
+        h2{
+            text-align: center
+        }
+        a:hover{
+            text-decoration:none;
+            background-color:rgb(0, 0, 0);
+            color:rgba(255, 255, 255, 0.502);
+        }
+        button{
+            text-align: center;
+            padding:2px 2px;
+            border:2px solid black;
+            border-radius: 4px;
+            text-decoration:none;
+            background-color:rgba(255, 255, 255, 0.502);
+            color:rgb(0, 0, 0);            
+        }
+        button:hover{
+            text-decoration:none;
+            background-color:rgb(0, 0, 0);
+            color:rgba(255, 255, 255, 0.502); 
+            cursor:pointer;           
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <h1>Registration:</h1>
+    <p>
+    Name:<br><input type="text" size=55 placeholder="Type here" name="username"><br>
+    E-mail:<br><input type="text" size=55 placeholder="Type here" name="username"><br>
+    Mobile:<br><input type="text" size=55 placeholder="Type here" name="username"><br>
+    Class:<br><input type="text" size=55 placeholder="Type here" name="username"><br>
+    Score of the last class:<br><input type="text" size=55 placeholder="Type here" name="username"><br>        
+    </p>
+    <div class="button">
+    <button popovertarget="Submit" style="font-size: 20px;">Submit</button>
+    </div>
+    <div id="Submit" popover>
+        Your Form has been submitted !<br>
+        <br>
+        <a href="Registration Page.html">Ok</a>
+    </div>
+    </div>
+    <h2>
+        <a href="My Project.html">Back</a>
+        <a href="Contact Us.html">Contact Us</a>
+    </h2>   
+</body>
+</html>

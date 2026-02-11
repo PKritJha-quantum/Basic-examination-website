@@ -1,0 +1,53 @@
+body{
+    background-image:url("backgroundimage.jpg");
+
+}
+h1{
+    text-align:center;
+    color:yellow;
+    font-size:50px;
+    text-shadow:0px 4px 4px black;
+    font-family: Broadway;
+}
+.box{
+    text-align:center;
+    color:white;
+    background-color:black;
+    border:4px dotted green;
+    font-family:Bookman Old Style;
+}
+a{
+    color:hsl(120, 100%, 58%);  
+    text-decoration:none;
+    font-size:20px;
+}
+a:hover{
+    color:hsl(168, 100%, 57%);
+    text-decoration:underline;
+    font-size:19px;
+}
+.container{
+    display:grid;
+    min-height:100vh;
+    grid-template-columns:1fr 2fr 1fr;
+    gap:0px;
+}
+.left-column{
+    background-color:black;
+    color:aqua;
+    padding:20px;
+    box-sizing:border-box;
+    border-right:5px solid hwb(0 0% 0%);
+}
+.main-column{
+    background-color: white;
+    padding:20px;
+    box-sizing:border-box;
+}
+.right-column{
+    background-color:black;
+    color:aqua;
+    padding:20px;
+    box-sizing:border-box;
+    border-left:5px solid hwb(0 0% 0%)
+}
